@@ -2,8 +2,9 @@
 
 Read this first in every Full Send session. Keep it short: rules and the current handoff only.
 
-## Where we left off (updated 2026-11-22)
+## Where we left off (updated 2026-12-28)
 
+- **Complete (Jordan, Dec 28).** No more work is planned. Don't suggest changes or ask for playtest feedback until Jordan says he wants enhancements.
 - **M4 embed live Nov 22 (built in the Open Slop repo, its R48):** 25 fast taps on Open Slop's Watch vibe button unlock Full Send, which opens full screen inside Open Slop in a frame loading this site with `?embed=openslop`. No code here changed (the game ignores the parameter for now). Anything that breaks framing (a header, a redirect, a move off GitHub Pages) breaks it, so keep `index.html` frameable. The leaderboard (M5) would build on this frame.
 
 - **Live:** https://elbrownbear.github.io/full-send/ (GitHub Pages, deploys on every push to `main`). Public repo, MIT. Placeholder art drawn in code.
@@ -21,10 +22,12 @@ Read this first in every Full Send session. Keep it short: rules and the current
 
 ## Exactly where to pick up
 
-1. Ask Jordan how the trick pieces that came back feel (sketchy landings, the meter's fill pace `SEND_PER_PT`, the names) and how the wider jumps, 40% fewer trees and fewer rocks/stumps play. Add nothing else to tricks until he's played it.
-2. Ask Jordan how M3 plays: which new people and set pieces are funny, which nobody noticed, and is the hill too busy now? Write the answers in CONTENT.md's Playtest notes (that's the M3 crew playtest the PRD asks for).
+Nothing to do. If Jordan wants enhancements, start from these notes, kept from Nov 22:
+
+1. How the trick pieces that came back feel (sketchy landings, the meter's fill pace `SEND_PER_PT`, the names) and how the wider jumps, 40% fewer trees and fewer rocks/stumps play. Add nothing else to tricks until he's played it.
+2. How M3 plays: which new people and set pieces are funny, which nobody noticed, and is the hill too busy now? Write the answers in CONTENT.md's Playtest notes (that's the M3 crew playtest the PRD asks for).
 3. Still open from M2: is patrol right now (`PATROL_*` in `core.js`), are rails easy to land on, do catwalks feel right?
-4. Ask how the game plays inside Open Slop (touch controls in the frame on iPhone). Then ask what's next: M5 (crew leaderboard through the frame), real pixel art, or content pass 2 (the 💡 items left in CONTENT.md: gear snob, moguls, lift line, weather, I-70 intro, bomb hole, Johnny Tsunami race, etc.).
+4. How the game plays inside Open Slop (touch controls in the frame on iPhone). Ideas for what's next: M5 (crew leaderboard through the frame), real pixel art, or content pass 2 (the 💡 items left in CONTENT.md: gear snob, moguls, lift line, weather, I-70 intro, bomb hole, Johnny Tsunami race, etc.).
 
 ## Project rules
 
